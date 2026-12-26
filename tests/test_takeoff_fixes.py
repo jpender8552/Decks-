@@ -1,5 +1,5 @@
 """Takeoff fixes from the engine code review (decktakeoff/takeoff.py), on the Prentice job (jobs/prentice_centennial.json) and
-its variants, Jefferson (a Vintage deck under a HardieTrim fascia) and every job in jobs/:
+its variants, the steel sample (a Vintage deck under a HardieTrim fascia) and every job in jobs/:
 B1 — a HardieTrim skirt takes its own trim screws, so a PVC deck under one orders no TOPLoc fascia screws, and every Cap-Tor
      "N screws needed (part a · part b ...)" total is the sum of the parts it lists (Prentice as Vintage with CONCEALoc and no
      border fastener once ordered a TOPLoc pack for the Hardie fascia and Cap-Tor "204 needed" for 37 + 170 + 194 = 401: a box short);
@@ -112,8 +112,8 @@ def test_pvc_fascia_without_hardie_still_takes_toploc(vintage):
     assert cparts == {"first row": parts["first row"]}                      # a Cortex border takes the border and the stairs
 
 
-def test_jefferson_hardie_fascia_orders_no_toploc():
-    t = _takeoff(json.loads((ROOT / "jobs" / "jefferson_louisville.json").read_text()))
+def test_steel_hardie_fascia_orders_no_toploc():
+    t = _takeoff(json.loads((ROOT / "jobs" / "steel_two_covers.json").read_text()))
     assert t.spec.extras.hardie_skirt and t.layout.decking.material == "PVC"
     assert not _lines(t, TOPLOC) and "Fascia" not in t.schedule
     line, tot, parts = _cap_tor(t)

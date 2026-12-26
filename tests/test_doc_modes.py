@@ -140,7 +140,7 @@ def test_cost_stack_other_jobs(tmp_path):
     assert "are priced on their own" in h and "is priced on its own" not in h
     s, p, h = _cost(tmp_path, "jobs/lansing_englewood.json", "s")
     assert "Sold · check or ACH" in h and "Cost to build" in h and "How the sell is set" not in h
-    s, p, h = _cost(tmp_path, "jobs/jefferson_louisville.json", "j")             # sold, nothing priced on its own
+    s, p, h = _cost(tmp_path, "jobs/steel_two_covers.json", "j")             # sold, nothing priced on its own
     assert f"scaled to the owner's ${s.extras.labor_total:,.0f} total" in h and f"Labor in the price {_m(p.labor, True)}" in h
     assert f"At the 40% floor the sell would be {_m(p.sell_floor)}." in h and "still at their price" not in h
     assert "both roof covers: posts, ledger, beam, rafters, sheathing, roofing, Hardie, set on the piers owner-set" in h

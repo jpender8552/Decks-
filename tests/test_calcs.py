@@ -137,7 +137,7 @@ def test_sheets_and_html(tmp_path):
 
 
 def test_steel_frame_is_outside_this_calc():
-    pkg = calcs.run_calcs(DeckSpec.from_dict(json.load(open("jobs/jefferson_louisville.json"))))
+    pkg = calcs.run_calcs(DeckSpec.from_dict(json.load(open("jobs/steel_two_covers.json"))))
     assert [c.result for c in pkg.checks] == ["REVIEW"]
 
 

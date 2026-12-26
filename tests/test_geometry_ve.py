@@ -171,7 +171,7 @@ def test_a_breaker_end_past_a_divider_joist_gets_its_own_block(prentice):
 
 
 @pytest.mark.parametrize("name, folder", [("prentice_centennial", "jobs"), ("prentice_centennial_irx", "jobs"), ("fillmore_centennial", "jobs"),
-                                          ("glengarry_2_fulton_new", "jobs"), ("glengarry_lower", "jobs"), ("jefferson_louisville", "jobs"),
+                                          ("glengarry_2_fulton_new", "jobs"), ("glengarry_lower", "jobs"), ("steel_two_covers", "jobs"),
                                           ("eagles_nest", "examples")])
 def test_no_breaker_end_overhangs_its_framing_more_than_an_inch(name, folder):
     """TimberTech composite guide p.2: 1" max overhang. Across the breaker's full width, framing within 1" of each of its ends

@@ -158,7 +158,7 @@ def test_the_day_plan_matches_the_frame_and_the_foundations():
     q = quote_markdown(t, p, DATE)
     n = re.search(r"\| Foundation \| (\d+) Diamond Pier", q).group(1)
     assert f"layout, {n} Diamond Piers driven, ledger set" in q                    # the Foundation row's count
-    t, _, _ = _job("jefferson_louisville")               # the old covers come out on day 1; no invented day rate for building the new ones
+    t, _, _ = _job("steel_two_covers")               # the old covers come out on day 1; no invented day rate for building the new ones
     days = _schedule(t)
     assert "old deck and roof covers out" in days[1] and not any("lean-to roof cover" in d for d in days)
 
@@ -185,7 +185,7 @@ def test_every_component_on_two_levels_and_on_steel():
     assert "6x10 Douglas fir drop beams (2 under the lower level, 1 under the upper level)" in rows["Frame"][2] and "8x8 Douglas fir rough columns" in rows["Frame"][2]
     assert rows["Foundations"][1:3] == ("Concrete caissons", '9 caissons: 5 under the lower level, 24" across and 3\'-6" deep; '
                                         '4 under the upper level, 30" across and 3\'-6" deep, with rebar')
-    rows = {r[0]: r for r in materials_rows(_job("jefferson_louisville")[0])}
+    rows = {r[0]: r for r in materials_rows(_job("steel_two_covers")[0])}
     assert rows["Frame"][1] == "CEMCO cold-formed steel, G90" and rows["Roof covers"][2].startswith("Two lean-to covers on 6x6 posts")
     # the deck posts on their saddles, the ledger track's screws and the tension ties, from the order (the LedgerLOKs on it are the roof covers')
     assert rows["Posts"][2] == "3 posts on galvanized steel beam saddles, on 7 Diamond Pier foundations; 4 steel side brackets tie the beams to the roof covers' posts"

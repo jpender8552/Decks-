@@ -1,5 +1,5 @@
 """The Decks & Docks order for the decking, fasteners, HardieTrim and rail — the Prentice job (jobs/prentice_centennial.json),
-its IRX alternate, Jefferson (HardieTrim on a steel frame) and every job in jobs/:
+its IRX alternate, the steel sample (HardieTrim on a steel frame) and every job in jobs/:
 - the field's 2 spares in all (the standard: "field boards +2"), on the length every row fits — Prentice 27 x 16' + 25 x 20';
 - Terrain+ / Reserve square-shouldered boards come in 16' and 20' only (TimberTech 2026 guide: TC5416DO / TC5420DO): the stair
   treads are cut from the picture-frame boards with one shared spare — Prentice 6 x 20' + 3 x 16', no 12' square edge;
@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 JOBS = sorted(p for p in (ROOT / "jobs").glob("*.json") if "messner" not in str(p))
 PRENTICE = json.loads((ROOT / "jobs" / "prentice_centennial.json").read_text())
 IRX_ALT = json.loads((ROOT / "jobs" / "prentice_centennial_irx.json").read_text())
-JEFFERSON = json.loads((ROOT / "jobs" / "jefferson_louisville.json").read_text())
+STEEL = json.loads((ROOT / "jobs" / "steel_two_covers.json").read_text())
 FILLMORE_ROOF = json.loads((ROOT / "jobs" / "fillmore_centennial_roof.json").read_text())
 LANSING = json.loads((ROOT / "jobs" / "lansing_englewood.json").read_text())
 
@@ -187,7 +187,7 @@ def test_hardietrim_nailed_and_sealed(t):
 
 
 def test_hardietrim_on_a_steel_frame_takes_screws():
-    tj = _takeoff(JEFFERSON)
+    tj = _takeoff(STEEL)
     assert tj.spec.framing.system == "steel" and tj.spec.extras.hardie_skirt
     (sc,) = [l for l in tj.lines if l.category == "Fascia" and "trim screw" in l.item]
     n = int(re.match(r"(\d+) screws", sc.why).group(1))

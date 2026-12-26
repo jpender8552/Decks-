@@ -1,0 +1,245 @@
+{
+ "job": "Steel frame sample: two decks + two lean-to covers",
+ "client": "",
+ "site": {
+  "state": "CO",
+  "ground_snow_psf": 30,
+  "wind_speed_mph": 145,
+  "frost_depth_in": 36,
+  "soil_bearing_psf": 1500,
+  "wui_fire_zone": false,
+  "seismic_design_category": "B"
+ },
+ "geometry": {
+  "height_in": 15,
+  "attachment": "ledger",
+  "board_direction": "parallel",
+  "picture_frame": true,
+  "house_color": "#c9bfae",
+  "zones": [
+   {
+    "name": "W",
+    "width_in": 177,
+    "depth_in": 44,
+    "wall_offset_in": 0,
+    "label": "Walkway"
+   },
+   {
+    "name": "M",
+    "width_in": 155,
+    "depth_in": 143,
+    "wall_offset_in": 0,
+    "label": "Main deck"
+   }
+  ],
+  "outline": [
+   [
+    0,
+    0
+   ],
+   [
+    27.667,
+    0
+   ],
+   [
+    27.667,
+    11.917
+   ],
+   [
+    14.75,
+    11.917
+   ],
+   [
+    14.75,
+    3.667
+   ],
+   [
+    0,
+    3.667
+   ]
+  ],
+  "house_blocks": [
+   [
+    -2.0,
+    30.0,
+    -28.0,
+    0
+   ]
+  ],
+  "house_openings": [
+   [
+    17.0,
+    23.0,
+    0,
+    0.1,
+    6.8
+   ],
+   [
+    4.5,
+    7.5,
+    0,
+    0.1,
+    6.8
+   ],
+   [
+    10.0,
+    13.0,
+    0,
+    3.0,
+    7.0
+   ]
+  ],
+  "covers": [
+   {
+    "name": "Main cover",
+    "x0": 14.75,
+    "x1": 27.667,
+    "y0": 0,
+    "y1": 11.667,
+    "slope": "+y",
+    "clear_high_in": 96,
+    "clear_low_in": 84,
+    "footing": "deck_pier",
+    "overhang_ft": 0.333,
+    "blinds": [
+     {
+      "from_ft": 15.3,
+      "to_ft": 21.2,
+      "lowered": true
+     },
+     {
+      "from_ft": 21.3,
+      "to_ft": 27.12,
+      "lowered": false
+     }
+    ],
+    "posts_x_ft": [
+     15.25,
+     27.167
+    ],
+    "beam": "4x10",
+    "ledger": "2x8"
+   },
+   {
+    "name": "Walkway cover",
+    "x0": 2.5,
+    "x1": 8.833,
+    "y0": 0,
+    "y1": 3.42,
+    "slope": "+y",
+    "clear_high_in": 89,
+    "clear_low_in": 82,
+    "posts_x_ft": [
+     3.0,
+     8.333
+    ],
+    "footing": "deck_pier",
+    "overhang_ft": 1.247,
+    "beam": "(2)2x8",
+    "ledger": "2x8"
+   }
+  ],
+  "height_min_in": 9
+ },
+ "framing": {
+  "system": "steel",
+  "joist_size": "600S",
+  "joist_species": "SYP",
+  "joist_spacing_in": 12,
+  "rim_plies": 2,
+  "ledger_fastener": "LedgerLOK",
+  "beams": [
+   {
+    "kind": "flush",
+    "size": "(2)600S",
+    "species": "SYP",
+    "setback_in": 0,
+    "zones": [
+     "W"
+    ],
+    "posts_x_ft": [
+     0.6,
+     3.0,
+     8.333,
+     14.15
+    ]
+   },
+   {
+    "kind": "flush",
+    "size": "(2)600S",
+    "species": "SYP",
+    "setback_in": 0,
+    "zones": [
+     "M"
+    ],
+    "posts_x_ft": [
+     15.25,
+     21.208,
+     27.167
+    ]
+   }
+  ],
+  "post_size": "6x6",
+  "footing_type": "diamond_pier",
+  "footing_model": "DP-50/50",
+  "joist_tape": false,
+  "footing_price": 150,
+  "steel_joist": "600S162-54",
+  "steel_track": "600T",
+  "post_rough": true,
+  "steel_deck_post": "wood"
+ },
+ "decking": {
+  "brand": "TimberTech",
+  "collection": "Vintage",
+  "color": "Weathered Teak",
+  "profile": "grooved",
+  "fascia": true,
+  "border_collection": "Vintage",
+  "border_color": "Weathered Teak",
+  "dividers": true,
+  "price_per_lf": 6.0
+ },
+ "railing": {
+  "system": "none",
+  "sides": []
+ },
+ "stairs": [
+  {
+   "side": "step:W-M",
+   "width_in": 60,
+   "position_in": 20,
+   "landing": "grade",
+   "rails": 0,
+   "closed_risers": true
+  }
+ ],
+ "extras": {
+  "demo_existing": true,
+  "demo_sf": 198,
+  "demo_covers": true,
+  "blinds_reinstall": false,
+  "engineered": true,
+  "engineering_note": "The covers and the steel frame are on the engineer's stamped set.",
+  "hardie_skirt": "4/4 x 10 Arctic White",
+  "hardie_color": "Arctic White",
+  "cover_soffit": "HardieSoffit 4x10 cedarmill Arctic White",
+  "cover_fascia": "HardieTrim 4/4 x 7.25 smooth Arctic White",
+  "cover_roof": "standing seam",
+  "cover_roof_color": "Black",
+  "cover_roof_panel": "mechanical",
+  "cover_gutters": false,
+  "exclusions": [
+   "Electrical",
+   "Roll-down blinds: existing, they stay"
+  ],
+  "under_deck_gravel": true,
+  "extra_beam_sets": 0,
+  "cover_post_species": "DF",
+  "cover_labor_total": 4500,
+  "labor_total": 9000,
+  "gm": 0.35,
+  "gm_below_floor": true,
+  "sell_override": 42000
+ }
+}

@@ -1,5 +1,5 @@
 """Crew documents per the makers' rules — the Prentice job (jobs/prentice_centennial.json) and the jobs that take the other branches
-(Jefferson's steel frame, Glengarry's zone-line breaker and engineered ledger, a deck without stairs, Fillmore's two levels): the
+(the steel sample's frame, Glengarry's zone-line breaker and engineered ledger, a deck without stairs, Fillmore's two levels): the
 build set's steps, the drawing labels, details and schedules, and the flags say what TimberTech (decking guide REV 09/23, IRX and
 IRX drink-rail guides, lighting), James Hardie (TR1509 09/25), Simpson and FastenMaster require — and none of the wrong statements.
 Spacings and counts are read from the layout and the order, so the tests hold while the geometry and order groups change them."""
@@ -108,8 +108,8 @@ def test_hardie_trim_step_per_tr1509(prentice):
 
 
 def test_hardie_on_a_steel_frame_takes_screws():
-    """Jefferson (CEMCO track rim, hat-channel furring): TR1509 p.3 — screws or ET&F pins into steel, 3/4" from the edges, no finish nails."""
-    j = _job(_spec("jobs/jefferson_louisville.json"))
+    """the steel sample (CEMCO track rim, hat-channel furring): TR1509 p.3 — screws or ET&F pins into steel, 3/4" from the edges, no finish nails."""
+    j = _job(_spec("jobs/steel_two_covers.json"))
     assert j["L"].spec.framing.system == "steel" and j["L"].spec.extras.hardie_skirt
     hs = _step(j, "HardieTrim")
     how = " ".join(hs["how"])

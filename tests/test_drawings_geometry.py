@@ -277,12 +277,12 @@ def _iso_records(job):
     return got
 
 
-@pytest.mark.parametrize("name", ["glengarry_3_parapet_existing", "glengarry_lower", "jefferson_louisville", "fillmore_centennial", "prentice_centennial"])
+@pytest.mark.parametrize("name", ["glengarry_3_parapet_existing", "glengarry_lower", "steel_two_covers", "fillmore_centennial", "prentice_centennial"])
 def test_the_frame_over_field_reorder_only_uncovers_what_stands_in_front(name):
     """Sampled across A-002 and A-003, the border-over-field paint order changes what shows on top only where a field board
     painted over a border or over something that stands in front of it (a rail on the deck, a cover post): at every point it
     changed, the face now on top is a border over the board, or the face a ray along the view meets first. A wall, a parapet,
-    a fascia, a riser or a lowered blind that the board hides stays hidden (Glengarry, Jefferson, Fillmore's step skirt)."""
+    a fascia, a riser or a lowered blind that the board hides stays hidden (Glengarry, the steel sample, Fillmore's step skirt)."""
     job = json.loads((ROOT / "jobs" / f"{name}.json").read_text())
     recs = _iso_records(job)
     assert len(recs) >= 2

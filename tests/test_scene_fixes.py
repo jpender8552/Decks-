@@ -8,7 +8,7 @@ A2. a miter cuts only the pieces that run along the side: the box frame's cross 
     isometrics); at an inside corner (box steps on Prentice's edge:5 and edge:6), where they would stand in the other step, the
     cross member is set back inside its own step and the rail's pieces go, instead of coming out reversed. A stair rail on the
     angled side at an outside corner stays whole (its pitched top rail, measured by its unturned box, once went and left its
-    posts); at a deep inside corner (two and three treads around the 90-degree corner of Jefferson's L) each tier keeps one
+    posts); at a deep inside corner (two and three treads around the 90-degree corner of the steel sample's L) each tier keeps one
     cross member at the miter instead of a stack of them on one spot; a stair rail that reaches over the miter line goes as
     a whole;
 A3. an option stair's guard across its opening stands on the deck rail's post line on a vertical outline side too, where the
@@ -273,15 +273,15 @@ def test_a_stair_rail_on_the_angled_side_stays_whole_at_an_outside_corner(total_
     assert min(v for v, _ in loc) < max(-k * u for _, u in loc)
 
 
-JEFFERSON_L = [[0, 0], [0, 3.667], [14.75, 3.667], [14.75, 11.917], [27.667, 11.917], [27.667, 0]]   # wound clockwise, as the edge: stair rule reads it
+STEEL_L = [[0, 0], [0, 3.667], [14.75, 3.667], [14.75, 11.917], [27.667, 11.917], [27.667, 0]]   # wound clockwise, as the edge: stair rule reads it
 
 
 def _deep_inside_corner(total_rise_in, rails=0):
-    """Jefferson's L outline (jobs/jefferson_louisville.json) with box steps wrapping its 90-degree inside corner: 177" along the
+    """the steel sample's L outline (jobs/steel_two_covers.json) with box steps wrapping its 90-degree inside corner: 177" along the
     whole of the left wing's front (edge:2) and 99" up the middle's side (edge:3) from that corner; rails: a stair rail on both
-    sides of each (on Prentice's rail system, as Jefferson has none)."""
-    job = _job("jefferson_louisville")
-    job["geometry"]["outline"] = copy.deepcopy(JEFFERSON_L)
+    sides of each (on Prentice's rail system, as the sample has none)."""
+    job = _job("steel_two_covers")
+    job["geometry"]["outline"] = copy.deepcopy(STEEL_L)
     if rails:
         job["railing"] = dict(copy.deepcopy(JOB["railing"]), edges=["edge:1", "edge:4", "edge:5"])
     job["stairs"] = [dict(side=s, width_in=w, position_in=0, total_rise_in=total_rise_in, landing="grade", rails=rails, build="box",
@@ -436,7 +436,7 @@ def test_a_british_gray_reads_as_gray():
 
 @pytest.mark.parametrize("name, path, british, american, key, default", [
     ("prentice_centennial", ("railing", "color"), "Grey", "Gray", "railmetal", "#141416"),
-    ("jefferson_louisville", ("extras", "cover_roof_color"), "Grey", "Gray", "ssroof", "#3a3c3f"),
+    ("steel_two_covers", ("extras", "cover_roof_color"), "Grey", "Gray", "ssroof", "#3a3c3f"),
     ("lansing_englewood", ("geometry", "sails", 0, "color"), "Steel Grey", "Steel Gray", "sail", "#e6e1d2"),
     ("prentice_centennial", ("extras", "hardie_color"), "Iron Grey", "Iron Gray", "hardie", "#4b3f34"),
     ("prentice_centennial", ("decking", "color"), "Sea Salt Grey", "Sea Salt Gray", "deck", None),

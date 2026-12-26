@@ -25,9 +25,9 @@ ROOT = Path(__file__).resolve().parent.parent
 TOL = 1e-6
 # outline decks with mitered pieces, and the kinds each carries at least: Prentice (the picture frame, and two box steps
 # mitered into one at a corner: the treads, risers, frame rims and stone beds that run along a side to it), Glengarry (a front
-# curve in mitered segments, sides a hair off square), Jefferson (a plain picture frame)
+# curve in mitered segments, sides a hair off square), the steel sample (a plain picture frame)
 JOBS = {"prentice_centennial": {"border", "tread", "riser", "rim", "stepbase"},
-        "glengarry_1_fulton_existing": {"border"}, "jefferson_louisville": {"border"}}
+        "glengarry_1_fulton_existing": {"border"}, "steel_two_covers": {"border"}}
 
 # just enough of three.js for quadPrism and material(); texFor hands back which grain was asked for
 HARNESS = r"""
