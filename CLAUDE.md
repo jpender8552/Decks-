@@ -1,6 +1,6 @@
 # GSX Deck Division: standing rules (read before any deck work)
 
-These are Jade Pender's rules for GS Exterior Experts. They override manufacturer defaults and generic "common practice". Every agent brief MUST carry them. When a document disagrees, follow these rules and flag the conflict.
+These are Jade Pender's rules for GS Exterior Experts. They override manufacturer defaults and generic "common practice". When a document disagrees, follow these rules and flag the conflict, unless Jade gave a newer dated rule. The newest one wins.
 
 ## Layout
 - **No butt joints, ever.** Every field board is one continuous piece between borders and dividers. If a run is longer than the longest board, add a **divider board**.
@@ -11,11 +11,14 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
   - blocking under every divider and frame board.
 
 ## Fastening
+- **In short (Jade, Dec 26, 2026):** composite on a wood frame gets hidden clips on the field; PVC gets Cortex; **every deck on a steel frame gets Cortex Drillers on every board**, composite included.
+  - Why: TimberTech does not allow CONCEALoc or FUSIONLoc clips on steel or aluminum framing.
+  - Scalloped composite takes no Cortex either, so ask Jade before putting it on steel.
 - **All PVC** (TimberTech Advanced PVC: Harvest, Vintage, Landmark, ...): face-screw **every** board with **Cortex** screws and plugs. No hidden clips and no SIDELoc on PVC.
-- **All composite** (TimberTech Reserve, Legacy, Terrain, Terrain+, Premier, ...):
+- **Full-profile composite on wood** (TimberTech Reserve, Legacy, Premier, Premier+):
   - **CONCEALoc** hidden clips on the grooved field;
   - **Cortex** face screws only on the square-shoulder borders, dividers, nosings and treads.
-- **Scalloped composite** (Prime, Prime+): Cortex is not approved. Use the hidden clip in the GSX standards.
+- **Scalloped composite** (Prime, Prime+, Terrain, Terrain+): Cortex is not approved. Use the hidden clip in the GSX standards and color-matched face screws.
 - **Face-screw counts on composite:**
   - first row: 1 per joist;
   - borders: 2 per bearing point;
@@ -24,13 +27,16 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
   Jade rejects heavier counts.
 
 ## Framing
-- **Composite:** 16" on center perpendicular, with **one** blocking row over the beam. Two rows is a PVC habit.
+- **Composite:** 16" on center perpendicular.
 - **PVC:** 12" on center.
+- **Blocking:** full rows every 8' on composite and every 4' on PVC, plus over the beam, behind the picture frame and at every rail post.
 - **Diagonal (45°) fields:** closer spacing, per TimberTech for each collection (verify and cite).
 - **Joist tape:** 2" on every joist and on blocking; 4" on rims and beams.
 - **Rims:** double front and side rims, never more plies.
   - Double rims hang in HUCQ210-2-SDS.
   - LUS hangers are for single joists only.
+- **Steel (CEMCO) frames:** Cortex Drillers on every board (no clips), no joist tape, L50 at joist ends, LS50 at corners, rims and beams one stud nested in one track, LedgerLOK 3-5/8". The tape and double-rim rules are for wood.
+- **Fulton posts:** 3" always, with 5-1/2" bolts.
 - **Ledger:**
   - LedgerLOK in 2 rows, staggered;
   - membrane behind;
@@ -48,6 +54,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 
   No attic stock.
 - No pricing in a takeoff. Jade prices; follow his pricing rules in the skill.
+- **General conditions:** just the dumpster(s) and portable toilet, at cost. No $/SF charge (Jade, Dec 26, 2026; replaces the $4/SF in the skill).
 
 ## Documents and visuals
 - Write facts only, in American spelling, with no adjectives Jade didn't write.
@@ -59,8 +66,8 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 - Isometrics are right-handed. Every board has grain and its own tone.
 
 ## Working rules
-- Read the job's facts file and these rules **before** briefing any agent, and paste the rules that apply into the brief.
-- An auditor checks every output against these rules before anything goes to Jade.
+- Read the job's facts file and these rules **before** briefing any agent. Most agents get this file automatically, so name the rules that matter.
+- An auditor checks every output against these rules before anything goes to Jade: one full check, then only what changed.
 - This repo is **public**:
   - never commit customer photos, personal or financial information, or private jobs;
-  - Messner stays on its private local branch.
+  - Jobs Jade marks private stay on their local branch.
