@@ -9,6 +9,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 - Every board end bears continuously:
   - a picture-frame joist about 1-1/2" inboard of the rim;
   - blocking under every divider and frame board.
+- **Overhang (Jade, Dec 28, 2026):** from the framing out, 1/2" fascia, then the picture-frame board runs 3/4" past the fascia.
 - **Stair sides:** fascia on both outside stringers (Jade, Dec 28, 2026).
 - **Drink rail:** on level rails only, never on stairs (Jade, Dec 28, 2026).
 
@@ -39,7 +40,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 - **Rims:** double front and side rims, never more plies.
   - Double rims hang in HUCQ210-2-SDS.
   - LUS hangers are for single joists only.
-- **Steel (CEMCO) frames:** Cortex Drillers on every board (no clips), no joist tape, L50 at joist ends, LS50 at corners, rims and beams one stud nested in one track, LedgerLOK 3-5/8". The tape and double-rim rules are for wood.
+- **Steel (CEMCO) frames:** Cortex Drillers on every board (no clips), L50 at joist ends, LS50 at corners, rims and beams one stud nested in one track, LedgerLOK 3-5/8". **Joist tape goes over the steel too (Jade, Dec 28, 2026)**, same widths as on wood. The double-rim rule is for wood.
 - **Fulton posts:** 3" always, with 5-1/2" bolts.
 - **Ledger:**
   - LedgerLOK in 2 rows, staggered;
@@ -57,6 +58,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
   - house wrap lapped over that.
 
   No Vycor under the decking.
+- **Windows (Jade, Dec 28, 2026):** the window maker's own install guide governs at every window opening, for the exact window being installed. On Pella that means Pella's order, tape, shims, nails, foam, head flashing and sealant, with Pella's numbers. The flashing order above is for decks, ground and roofs, not windows.
 - **Hardie clearance:** at least 6" above the ground and 2" above decks and roofs. It never touches them.
 - **Battens** land on the studs, so their spacing follows the framing.
 
