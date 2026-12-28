@@ -18,6 +18,8 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 - **Full-profile composite on wood** (TimberTech Reserve, Legacy, Premier, Premier+):
   - **CONCEALoc** hidden clips on the grooved field;
   - **Cortex** face screws only on the square-shoulder borders, dividers, nosings and treads.
+- **Placing Cortex screws (Jade, Dec 28, 2026):** 1/2" from the board ends and 1/2" from the sides, every time, whatever the manufacturer's number is. No pre-drilling. Drive them with the Cortex bit.
+- **No Cortex on fascia or risers (Jade, Dec 28, 2026):** use Starborn Cap-Tor xd Metal screws, color matched. On a steel frame, Cortex Drillers go everywhere else.
 - **Scalloped composite** (Prime, Prime+, Terrain, Terrain+): Cortex is not approved. Use the hidden clip in the GSX standards and color-matched face screws.
 - **Face-screw counts on composite:**
   - first row: 1 per joist;
