@@ -21,7 +21,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
   - **CONCEALoc** hidden clips on the grooved field;
   - **Cortex** face screws only on the square-shoulder borders, dividers, nosings and treads.
 - **Placing Cortex screws (Jade, Dec 28, 2026):** 1/2" from the board ends and 1/2" from the sides, every time, whatever the manufacturer's number is. On the outside edge of the picture frame, go as close to the edge as possible while still hitting the framing. No pre-drilling. Drive them with the Cortex bit.
-- **No Cortex on fascia or risers (Jade, Dec 28, 2026):** use Starborn Cap-Tor xd Metal screws, color matched. On a steel frame, Cortex Drillers go everywhere else, except stair treads on wood stringers, which get regular Cortex.
+- **No Cortex on fascia or risers (Jade, Dec 28, 2026):** fascia gets Starborn Cap-Tor xd Metal screws and risers get TimberTech TOPLoc screws, both color matched. On a steel frame, Cortex Drillers go everywhere else, except stair treads on wood stringers, which get regular Cortex.
 - **Scalloped composite** (Prime, Prime+, Terrain, Terrain+): Cortex is not approved. Use the hidden clip in the GSX standards and color-matched face screws.
 - **Face-screw counts on composite:**
   - first row: 1 per joist;
