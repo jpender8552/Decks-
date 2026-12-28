@@ -9,9 +9,11 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 - Every board end bears continuously:
   - a picture-frame joist about 1-1/2" inboard of the rim;
   - blocking under every divider and frame board.
+- **Stair sides:** fascia on both outside stringers (Jade, Dec 28, 2026).
+- **Drink rail:** on level rails only, never on stairs (Jade, Dec 28, 2026).
 
 ## Fastening
-- **In short (Jade, Dec 26, 2026):** composite on a wood frame gets hidden clips on the field; PVC gets Cortex; **every deck on a steel frame gets Cortex Drillers on every board**, composite included.
+- **In short (Jade, Dec 26, 2026):** composite on a wood frame gets hidden clips on the field; PVC gets Cortex; **every deck on a steel frame gets Cortex Drillers on every board**, composite included. Stairs with wood stringers get regular Cortex on the treads.
   - Why: TimberTech does not allow CONCEALoc or FUSIONLoc clips on steel or aluminum framing.
   - Scalloped composite takes no Cortex either, so ask Jade before putting it on steel.
 - **All PVC** (TimberTech Advanced PVC: Harvest, Vintage, Landmark, ...): face-screw **every** board with **Cortex** screws and plugs. No hidden clips and no SIDELoc on PVC.
@@ -19,7 +21,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
   - **CONCEALoc** hidden clips on the grooved field;
   - **Cortex** face screws only on the square-shoulder borders, dividers, nosings and treads.
 - **Placing Cortex screws (Jade, Dec 28, 2026):** 1/2" from the board ends and 1/2" from the sides, every time, whatever the manufacturer's number is. On the outside edge of the picture frame, go as close to the edge as possible while still hitting the framing. No pre-drilling. Drive them with the Cortex bit.
-- **No Cortex on fascia or risers (Jade, Dec 28, 2026):** use Starborn Cap-Tor xd Metal screws, color matched. On a steel frame, Cortex Drillers go everywhere else.
+- **No Cortex on fascia or risers (Jade, Dec 28, 2026):** use Starborn Cap-Tor xd Metal screws, color matched. On a steel frame, Cortex Drillers go everywhere else, except stair treads on wood stringers, which get regular Cortex.
 - **Scalloped composite** (Prime, Prime+, Terrain, Terrain+): Cortex is not approved. Use the hidden clip in the GSX standards and color-matched face screws.
 - **Face-screw counts on composite:**
   - first row: 1 per joist;
@@ -47,6 +49,17 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
   - (4) DTT1Z lateral ties.
 - The full framing, railing, footing and pricing standards are in the gsx-deck-docs skill: `references/standards.md`.
 
+## Walls, flashing and siding (Jade, Dec 28, 2026)
+- **Flashing order**, from the sheathing out, wherever a deck or the ground meets the wall:
+  - Vycor 12" up the wall;
+  - 6" metal flashing over it;
+  - a second Vycor over the top edge of the metal;
+  - house wrap lapped over that.
+
+  No Vycor under the decking.
+- **Hardie clearance:** at least 6" above the ground and 2" above decks and roofs. It never touches them.
+- **Battens** land on the studs, so their spacing follows the framing.
+
 ## Takeoffs and orders
 - Every line has **NET** (the drawing count) and **ORDER** (the PO quantity), with a one-line reason wherever they differ.
 - **Overage:**
@@ -61,6 +74,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 ## Documents and visuals
 - Write facts only, in American spelling, with no adjectives Jade didn't write.
 - Use no permit, inspection or AHJ wording unless Jade asks for it.
+- No internal notes in client PDFs (Jade, Dec 28, 2026).
 - Use official GSX logos only.
 - QA means looking at every rendered page and image.
 - Send files individually, never zipped.
