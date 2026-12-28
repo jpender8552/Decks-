@@ -51,6 +51,7 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
 - The full framing, railing, footing and pricing standards are in the gsx-deck-docs skill: `references/standards.md`.
 
 ## Walls, flashing and siding (Jade, Dec 28, 2026)
+- **Follow James Hardie (Jade, Dec 28, 2026):** Hardie's install guides govern all siding, battens, trim, soffit and fascia. The rules, tables and links are in the `hardie-install` skill (`.claude/skills/hardie-install`). Read it before any Hardie work. Colorado is HZ5.
 - **Flashing order**, from the sheathing out, wherever a deck or the ground meets the wall:
   - Vycor 12" up the wall;
   - 6" metal flashing over it;
@@ -58,7 +59,8 @@ These are Jade Pender's rules for GS Exterior Experts. They override manufacture
   - house wrap lapped over that.
 
   No Vycor under the decking.
-- **Windows (Jade, Dec 28, 2026):** the window maker's own install guide governs at every window opening, for the exact window being installed. On Pella that means Pella's order, tape, shims, nails, foam, head flashing and sealant, with Pella's numbers. The flashing order above is for decks, ground and roofs, not windows.
+- **Where a roof meets a wall (Jade, Dec 28, 2026):** follow the shingle maker's manual and James Hardie's, not the order above. Ice and water shield, not Vycor. Step flashing at every shingle course, nailed to the roof only. House wrap laps over it.
+- **Windows (Jade, Dec 28, 2026):** the window maker's own install guide governs at every window opening, for the exact window being installed. On Pella that means Pella's order, tape, shims, nails, foam, head flashing and sealant, with Pella's numbers. The flashing order above is for decks and the ground only.
 - **Hardie clearance:** at least 6" above the ground and 2" above decks and roofs. It never touches them.
 - **Battens** land on the studs, so their spacing follows the framing.
 
